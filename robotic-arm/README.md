@@ -10,6 +10,8 @@ An Arduino Uno reads three 50 kΩ potentiometers and moves three servo motors. T
 
 ![Circuit diagram](images/circuit.png)
 
+*Suggested circuit diagram from the CSAI 205 course project handout.*
+
 | Joint | Potentiometer | Servo signal | Angle range |
 |---|---|---|---|
 | Lower | A0 | D2 | 10° to 85° |
