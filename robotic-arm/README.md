@@ -27,3 +27,7 @@ The servos use a separate 5 V supply. Its ground is connected to the Arduino gro
 ## Limitation
 
 A detached servo does not actively hold its position, so a heavy load could move the arm.
+
+## Team
+
+Mohamed Eladawi, Yaser Zaher, Abdelrahman Ashraf
