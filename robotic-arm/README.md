@@ -2,7 +2,7 @@
 
 An Arduino Uno reads three 50 kΩ potentiometers and moves three servo motors. Turning a knob moves the matching joint.
 
-[Watch the demo video](robotic-arm-demo.mp4)
+[Download the demo video (27 seconds, 4 MB)](robotic-arm-demo.mp4?raw=true)
 
 ![Arm close-up](images/arm-close-up.jpg)
 
